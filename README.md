@@ -1,7 +1,7 @@
 
 # DeepSeek AI Home Assistant Integration
 
-这是一个基于智谱AI组件架构的DeepSeek AI Home Assistant集成组件。
+这是一个基于智谱AI组件架构修改而来的的DeepSeek AI Home Assistant集成组件。
 
 ## 功能特性
 
