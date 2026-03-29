@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "设置DeepSeek AI",
+        "description": "请输入您的DeepSeek API密钥。您可以在 https://platform.deepseek.com/api_keys 获取API密钥。",
+        "data": {
+          "api_key": "API密钥",
+          "api_url": "API URL (可选)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API密钥无效",
+      "cannot_connect": "无法连接到DeepSeek服务",
+      "unknown": "发生未知错误"
+    },
+    "abort": {
+      "already_configured": "此账户已配置"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "配置DeepSeek对话助手",
+        "description": "配置DeepSeek对话助手的参数。",
+        "data": {
+          "name": "名称",
+          "recommended": "使用推荐设置",
+          "prompt": "系统提示词",
+          "chat_model": "聊天模型",
+          "temperature": "温度 (0-2)",
+          "top_p": "Top P (0-1)",
+          "top_k": "Top K",
+          "max_tokens": "最大令牌数",
+          "max_history_messages": "最大历史消息数"
+        }
+      }
+    }
+  }
+}
